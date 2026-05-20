@@ -1,6 +1,11 @@
-# HTB Writeups — fogazi42
+# HTB Writeups — `fogazi42`
 
-Practice writeups from active HackTheBox solves.
+```
+$ ls boxes/ | wc -l
+25
+```
+
+Practice writeups from active HackTheBox solves — web exploitation, Active Directory attacks, Linux & Windows privilege escalation.
 
 **Featured:** [Networked](boxes/networked.md) · [Pandora](boxes/pandora.md) · [UpDown](boxes/updown.md) · [CozyHosted](boxes/cozyhosted.md) · [Help](boxes/help.md)
 
